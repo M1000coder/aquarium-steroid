@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Tank volume",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "Length (cm)",
+        "default": 80.0
+      },
+      {
+        "label": "Width (cm)",
+        "default": 35.0
+      },
+      {
+        "label": "Height (cm)",
+        "default": 40.0
+      }
+    ],
+    "expr": "a*b*c/1000"
+  },
+  {
+    "name": "Water weight",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Glass+stand (kg)",
+        "default": 25.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "Heater watts",
+    "unit": "W",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Watts per litre",
+        "default": 1.2
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Filter flow target",
+    "unit": "L/h",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Turnovers/hour",
+        "default": 5.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Water change",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Change (%)",
+        "default": 30.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Stocking guide",
+    "unit": "cm of fish",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "cm per litre",
+        "default": 0.8
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Gravel needed",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Base area (m\u00b2)",
+        "default": 0.28
+      },
+      {
+        "label": "Depth (cm)",
+        "default": 5.0
+      },
+      {
+        "label": "Density factor",
+        "default": 16.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Light watts guide",
+    "unit": "W",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "W per litre",
+        "default": 0.5
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Evaporation top-up",
+    "unit": "L/week",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Loss (%/week)",
+        "default": 4.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Food monthly cost",
+    "unit": "\u20ac/month",
+    "fields": [
+      {
+        "label": "Grams/day",
+        "default": 2.0
+      },
+      {
+        "label": "Price (\u20ac/100g)",
+        "default": 6.0
+      }
+    ],
+    "expr": "a*30/100*b"
+  },
+  {
+    "name": "CO2 bubble rate",
+    "unit": "bubbles/min",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 112.0
+      },
+      {
+        "label": "Factor",
+        "default": 0.35
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Electricity yearly",
+    "unit": "\u20ac/year",
+    "fields": [
+      {
+        "label": "Watts total",
+        "default": 120.0
+      },
+      {
+        "label": "Hours/day",
+        "default": 14.0
+      },
+      {
+        "label": "Price (\u20ac/kWh)",
+        "default": 0.32
+      }
+    ],
+    "expr": "a*b*365/1000*c"
+  }
+]
